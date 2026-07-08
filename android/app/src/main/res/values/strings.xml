@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">SpendWise</string>
+  <string name="widget_spendwisebudgetwidget_description" translatable="false">See your active budget list total at a glance.</string>
+</resources>
