@@ -13,6 +13,7 @@
     "@tailwindcss/vite": "^4.3.2",
     "expo": "~56.0.0-preview.8",
     "firebase": "^12.15.0",
+    "JSON": "^1.0.0",
     "lucide-react": "^1.23.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
